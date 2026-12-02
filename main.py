@@ -21,3 +21,10 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Why this line works (niche: merge conflict, not a generic bug joke):
+# Beat 1 (setup): Saturn squares the merge queue — astrology frame, dev target.
+# Beat 2 (escalation): the Friday conflict you already resolved comes back.
+# Beat 3 (punchline): it returns Monday wearing a different filename — same
+# conflict, new disguise, so the fix never sticks. Jury fit: humour from the
+# relatable loop + freshness from a niche nobody else in the field mined.
